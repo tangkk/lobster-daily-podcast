@@ -14,7 +14,7 @@
 文字版主页：https://tangkk.github.io/daily_brief/</description>
     <managingEditor>dengjunqi06323011@gmail.com (龙虾日报)</managingEditor>
     <webMaster>dengjunqi06323011@gmail.com (龙虾日报)</webMaster>
-    <lastBuildDate>Sun, 29 Nov 2026 23:11:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:12:45 +0000</lastBuildDate>
     <ttl>60</ttl>
     <itunes:type>episodic</itunes:type>
     <itunes:author>龙虾日报</itunes:author>
@@ -42,7 +42,11 @@
       <itunes:category text="Business News" />
     </itunes:category>
     <itunes:keywords>AI,人工智能,财经,早报,美股,科技新闻,投资,龙虾日报</itunes:keywords>
-    <item><pubDate>Sun, 29 Nov 2026 23:11:52 +0000</pubDate><title>11.30｜英伟达暂停东南亚服务器交付；OPEC+暂缓定产量｜压力指数 81</title><description>英伟达据报暂停向马来西亚、新加坡、泰国和印度尼西亚交付部分人工智能服务器，美国新规已把许可要求带入算力项目的交付环节。欧佩克及其合作产油国认可明年的产能评估，却尚未定出新的产量目标。美国黑色星期五的线上消费额升至一百三十一亿美元。中国电信公开了在国产芯片上训练的大模型。今天我们依次看算力、能源、消费与企业经营的最新证据。
+    <item><pubDate>Mon, 30 Nov 2026 23:12:45 +0000</pubDate><title>12.01｜Anthropic 延后新模型训练；英伟达规划 20 万 GPU；中国 PMI 49.4｜压力指数 79</title><description>Anthropic 将下一代模型的预训练推迟到至少明年一月，给模型权重防护和安全评估增加时间。英伟达与合作伙伴宣布在以色列分阶段部署超过二十万张图形处理器，规划延伸到二零三零年。中国十一月制造业采购经理指数仍低于五十。加拿大公布新的季度增长数据；美国股市的存储和芯片板块继续走强。
+
+今日数字：至少六周。这是 Anthropic 下一代模型预训练从原定十一月推迟到至少明年一月的时间变化。调整针对一个新模型的研发起点，现有产品的服务没有被宣布暂停。
+
+文字版：https://tangkk.github.io/daily_brief/2026/12/01/</description><guid isPermaLink="false">ep103-daily-2026-12-01</guid><enclosure url="https://pub-e2d65fa7f70240878f2e556592826485.r2.dev/daily/ep103-daily-2026-12-01.mp3" length="1280396" type="audio/mpeg" /><itunes:duration>00:05:20</itunes:duration><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item><item><pubDate>Sun, 29 Nov 2026 23:11:52 +0000</pubDate><title>11.30｜英伟达暂停东南亚服务器交付；OPEC+暂缓定产量｜压力指数 81</title><description>英伟达据报暂停向马来西亚、新加坡、泰国和印度尼西亚交付部分人工智能服务器，美国新规已把许可要求带入算力项目的交付环节。欧佩克及其合作产油国认可明年的产能评估，却尚未定出新的产量目标。美国黑色星期五的线上消费额升至一百三十一亿美元。中国电信公开了在国产芯片上训练的大模型。今天我们依次看算力、能源、消费与企业经营的最新证据。
 
 今日数字：一百三十一亿美元，这是 Adobe 统计的美国黑色星期五线上消费额，比上年同期增长百分之十一点一。它只涵盖线上交易，金额增长同时受到价格和购买数量影响，不能直接当作销量增长。
 
