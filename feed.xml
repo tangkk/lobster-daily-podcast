@@ -14,7 +14,7 @@
 文字版主页：https://tangkk.github.io/daily_brief/</description>
     <managingEditor>dengjunqi06323011@gmail.com (龙虾日报)</managingEditor>
     <webMaster>dengjunqi06323011@gmail.com (龙虾日报)</webMaster>
-    <lastBuildDate>Tue, 01 Dec 2026 23:11:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:12:15 +0000</lastBuildDate>
     <ttl>60</ttl>
     <itunes:type>episodic</itunes:type>
     <itunes:author>龙虾日报</itunes:author>
@@ -42,7 +42,11 @@
       <itunes:category text="Business News" />
     </itunes:category>
     <itunes:keywords>AI,人工智能,财经,早报,美股,科技新闻,投资,龙虾日报</itunes:keywords>
-    <item><pubDate>Tue, 01 Dec 2026 23:11:20 +0000</pubDate><title>12.02｜亚马逊新推理芯片进入预览；英伟达联手 Cerebras；欧元区通胀 3.7%｜压力指数 79</title><description>亚马逊推出结合专用存储芯片的推理系统，已经向少量客户开放预览；英伟达和 Cerebras 则开始把两种架构放进同一套推理服务。欧洲十一月的初步通胀降到百分之三点七，美国十月职位空缺约七百七十万。消费方面，网络星期一美国线上交易额达到一百五十六亿美元。
+    <item><pubDate>Wed, 02 Dec 2026 23:12:15 +0000</pubDate><title>12.03｜Snowflake 产品收入增 45%；Salesforce 营收 116 亿；美企新增岗位 7.6 万｜压力指数 78</title><description>企业软件的最新财报，给人工智能需求提供了两组可以核对的收入数据。Snowflake 的产品收入同比增长百分之四十五，Salesforce 的总营收增长百分之十三。美国私人企业十一月增加七万六千个岗位。芯片供应链方面，Marvell 的数据中心业务也有新的已确认销售额。
+
+今日数字：十六点八二亿美元。这是 Snowflake 最近一个财季的产品收入，较上年同期增长百分之四十五。它主要来自客户实际使用计算、存储和数据传输资源。公司尚未单独披露其中有多少来自人工智能应用。
+
+文字版：https://tangkk.github.io/daily_brief/2026/12/03/</description><guid isPermaLink="false">ep105-daily-2026-12-03</guid><enclosure url="https://pub-e2d65fa7f70240878f2e556592826485.r2.dev/daily/ep105-daily-2026-12-03.mp3" length="1348748" type="audio/mpeg" /><itunes:duration>00:05:37</itunes:duration><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item><item><pubDate>Tue, 01 Dec 2026 23:11:20 +0000</pubDate><title>12.02｜亚马逊新推理芯片进入预览；英伟达联手 Cerebras；欧元区通胀 3.7%｜压力指数 79</title><description>亚马逊推出结合专用存储芯片的推理系统，已经向少量客户开放预览；英伟达和 Cerebras 则开始把两种架构放进同一套推理服务。欧洲十一月的初步通胀降到百分之三点七，美国十月职位空缺约七百七十万。消费方面，网络星期一美国线上交易额达到一百五十六亿美元。
 
 今日数字：一百五十六亿美元。Adobe 统计的美国网络星期一线上消费额比上年增长百分之九点五，高于它此前预计的一百五十一亿美元。这个金额反映线上名义消费，价格变化和促销力度也会影响数字。
 
