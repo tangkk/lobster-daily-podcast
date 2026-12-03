@@ -14,7 +14,7 @@
 文字版主页：https://tangkk.github.io/daily_brief/</description>
     <managingEditor>dengjunqi06323011@gmail.com (龙虾日报)</managingEditor>
     <webMaster>dengjunqi06323011@gmail.com (龙虾日报)</webMaster>
-    <lastBuildDate>Wed, 02 Dec 2026 23:12:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:13:34 +0000</lastBuildDate>
     <ttl>60</ttl>
     <itunes:type>episodic</itunes:type>
     <itunes:author>龙虾日报</itunes:author>
@@ -42,7 +42,11 @@
       <itunes:category text="Business News" />
     </itunes:category>
     <itunes:keywords>AI,人工智能,财经,早报,美股,科技新闻,投资,龙虾日报</itunes:keywords>
-    <item><pubDate>Wed, 02 Dec 2026 23:12:15 +0000</pubDate><title>12.03｜Snowflake 产品收入增 45%；Salesforce 营收 116 亿；美企新增岗位 7.6 万｜压力指数 78</title><description>企业软件的最新财报，给人工智能需求提供了两组可以核对的收入数据。Snowflake 的产品收入同比增长百分之四十五，Salesforce 的总营收增长百分之十三。美国私人企业十一月增加七万六千个岗位。芯片供应链方面，Marvell 的数据中心业务也有新的已确认销售额。
+    <item><pubDate>Thu, 03 Dec 2026 23:13:34 +0000</pubDate><title>12.04｜美国能源许可法签署；亚马逊定价 130 亿美元债券；加密系统升级提速｜压力指数 78</title><description>美国能源和基础设施许可改革法案已经签署，新建数据中心需要规划新增用电的成本承担方式。亚马逊为一百三十亿美元可转债确定票息和转股价格。美国网络安全机构建议加快加密系统升级，同时说明目前没有立即且广泛的安全威胁。企业软件商 C3 AI 撤回全年收入指引，美国每周新增申领失业救济人数降至十八点一万。欧洲航天局发布了规模空前的银河系测量数据。
+
+今日数字：一百三十亿美元。这是亚马逊已经确定价格的可转债本金，年票息百分之零点七五，交易预计在今天完成。公司说资金可用于一般企业用途，包括资本开支，没有指定全部投入人工智能。
+
+文字版：https://tangkk.github.io/daily_brief/2026/12/04/</description><guid isPermaLink="false">ep106-daily-2026-12-04</guid><enclosure url="https://pub-e2d65fa7f70240878f2e556592826485.r2.dev/daily/ep106-daily-2026-12-04.mp3" length="1353548" type="audio/mpeg" /><itunes:duration>00:05:38</itunes:duration><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item><item><pubDate>Wed, 02 Dec 2026 23:12:15 +0000</pubDate><title>12.03｜Snowflake 产品收入增 45%；Salesforce 营收 116 亿；美企新增岗位 7.6 万｜压力指数 78</title><description>企业软件的最新财报，给人工智能需求提供了两组可以核对的收入数据。Snowflake 的产品收入同比增长百分之四十五，Salesforce 的总营收增长百分之十三。美国私人企业十一月增加七万六千个岗位。芯片供应链方面，Marvell 的数据中心业务也有新的已确认销售额。
 
 今日数字：十六点八二亿美元。这是 Snowflake 最近一个财季的产品收入，较上年同期增长百分之四十五。它主要来自客户实际使用计算、存储和数据传输资源。公司尚未单独披露其中有多少来自人工智能应用。
 
