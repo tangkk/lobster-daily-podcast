@@ -14,7 +14,7 @@
 文字版主页：https://tangkk.github.io/daily_brief/</description>
     <managingEditor>dengjunqi06323011@gmail.com (龙虾日报)</managingEditor>
     <webMaster>dengjunqi06323011@gmail.com (龙虾日报)</webMaster>
-    <lastBuildDate>Sat, 05 Dec 2026 23:13:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:12:02 +0000</lastBuildDate>
     <ttl>60</ttl>
     <itunes:type>episodic</itunes:type>
     <itunes:author>龙虾日报</itunes:author>
@@ -42,7 +42,11 @@
       <itunes:category text="Business News" />
     </itunes:category>
     <itunes:keywords>AI,人工智能,财经,早报,美股,科技新闻,投资,龙虾日报</itunes:keywords>
-    <item><pubDate>Sat, 05 Dec 2026 23:13:21 +0000</pubDate><title>周回顾 12.06｜美国就业减少 6000；纳指周涨 0.2%；Snowflake 产品收入增 45%｜压力指数 81</title><description>美国十一月就业人数减少六千，此前两个月的数据合计下修七万八千；美股周初修复，周五科技股再度明显下跌，纳斯达克全周只保留约百分之零点二的涨幅。人工智能产业链出现了更清晰的分层：芯片和数据服务商确认收入增长，一些应用软件商也披露了付费客户和年费数据，另一些公司的销售却在下降。资金、设备、云端使用与最终客户回款，仍需逐层核对。
+    <item><pubDate>Sun, 06 Dec 2026 23:12:02 +0000</pubDate><title>12.07｜摩尔线程交付 2 万张 GPU；迈威生物两项Ⅲ期试验达标；台积电第五座美国晶圆厂动工｜压力指数 81</title><description>摩尔线程披露，单个智算集群所需的两万张图形处理器已完成交付，客户反馈设备已经上架、点亮。迈威生物称，一款抗体偶联药物的两项三期临床试验，期中分析达到主要终点。台积电在美国亚利桑那州的第五座先进晶圆厂开始施工。中国还发布了重复使用火箭的标准体系，CR450 动车组完成设计定型。OpenAI 公开六份四维拓扑学手稿，其重大数学结论仍需外部检验。
+
+今日数字：两万张。这是摩尔线程称已交给同一个客户训练集群的 MTT S5000 图形处理器数量。客户反馈集群已经点亮，实际运行量、利用率和项目收入仍待后续披露。
+
+文字版：https://tangkk.github.io/daily_brief/2026/12/07/</description><guid isPermaLink="false">ep109-daily-2026-12-07</guid><enclosure url="https://pub-e2d65fa7f70240878f2e556592826485.r2.dev/daily/ep109-daily-2026-12-07.mp3" length="1297004" type="audio/mpeg" /><itunes:duration>00:05:24</itunes:duration><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item><item><pubDate>Sat, 05 Dec 2026 23:13:21 +0000</pubDate><title>周回顾 12.06｜美国就业减少 6000；纳指周涨 0.2%；Snowflake 产品收入增 45%｜压力指数 81</title><description>美国十一月就业人数减少六千，此前两个月的数据合计下修七万八千；美股周初修复，周五科技股再度明显下跌，纳斯达克全周只保留约百分之零点二的涨幅。人工智能产业链出现了更清晰的分层：芯片和数据服务商确认收入增长，一些应用软件商也披露了付费客户和年费数据，另一些公司的销售却在下降。资金、设备、云端使用与最终客户回款，仍需逐层核对。
 
 本周数字：负六千，这是美国十一月非农就业岗位的变动。失业率为百分之四点零，九月和十月的就业增量合计下修七万八千。单月就业数字可能修订，但最新公布的信息已经改变了此前对招聘速度的判断。
 
