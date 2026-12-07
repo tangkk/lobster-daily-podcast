@@ -14,7 +14,7 @@
 文字版主页：https://tangkk.github.io/daily_brief/</description>
     <managingEditor>dengjunqi06323011@gmail.com (龙虾日报)</managingEditor>
     <webMaster>dengjunqi06323011@gmail.com (龙虾日报)</webMaster>
-    <lastBuildDate>Sun, 06 Dec 2026 23:12:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:11:43 +0000</lastBuildDate>
     <ttl>60</ttl>
     <itunes:type>episodic</itunes:type>
     <itunes:author>龙虾日报</itunes:author>
@@ -42,7 +42,11 @@
       <itunes:category text="Business News" />
     </itunes:category>
     <itunes:keywords>AI,人工智能,财经,早报,美股,科技新闻,投资,龙虾日报</itunes:keywords>
-    <item><pubDate>Sun, 06 Dec 2026 23:12:02 +0000</pubDate><title>12.07｜摩尔线程交付 2 万张 GPU；迈威生物两项Ⅲ期试验达标；台积电第五座美国晶圆厂动工｜压力指数 81</title><description>摩尔线程披露，单个智算集群所需的两万张图形处理器已完成交付，客户反馈设备已经上架、点亮。迈威生物称，一款抗体偶联药物的两项三期临床试验，期中分析达到主要终点。台积电在美国亚利桑那州的第五座先进晶圆厂开始施工。中国还发布了重复使用火箭的标准体系，CR450 动车组完成设计定型。OpenAI 公开六份四维拓扑学手稿，其重大数学结论仍需外部检验。
+    <item><pubDate>Mon, 07 Dec 2026 23:11:43 +0000</pubDate><title>12.08｜礼来新减重药试验减重 25.7%；纳指跌 1.5%；特斯拉与 SpaceX 终止合并评估｜压力指数 81</title><description>礼来公布新减重候选药与现有畅销药直接比较的三期试验初步结果，新药平均减重幅度更大，但因不良反应停止治疗的比例也更高。美国最新交易日，纳斯达克指数再跌约百分之一点五，英伟达下跌百分之五点七。SpaceX 正式结束与特斯拉的潜在合并评估，特斯拉股价下跌超过一成。中国公布全国社保基金投资新规，美国新数据则显示家庭短期通胀预期回落，十月循环消费信贷转为收缩。
+
+今日数字：百分之二十五点七。这是礼来称，在直接对照试验中，使用新减重候选药的人治疗八十周后的平均体重降幅。对照的已上市药 Zepbound 平均降幅是百分之二十点三。
+
+文字版：https://tangkk.github.io/daily_brief/2026/12/08/</description><guid isPermaLink="false">ep110-daily-2026-12-08</guid><enclosure url="https://pub-e2d65fa7f70240878f2e556592826485.r2.dev/daily/ep110-daily-2026-12-08.mp3" length="1294604" type="audio/mpeg" /><itunes:duration>00:05:24</itunes:duration><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item><item><pubDate>Sun, 06 Dec 2026 23:12:02 +0000</pubDate><title>12.07｜摩尔线程交付 2 万张 GPU；迈威生物两项Ⅲ期试验达标；台积电第五座美国晶圆厂动工｜压力指数 81</title><description>摩尔线程披露，单个智算集群所需的两万张图形处理器已完成交付，客户反馈设备已经上架、点亮。迈威生物称，一款抗体偶联药物的两项三期临床试验，期中分析达到主要终点。台积电在美国亚利桑那州的第五座先进晶圆厂开始施工。中国还发布了重复使用火箭的标准体系，CR450 动车组完成设计定型。OpenAI 公开六份四维拓扑学手稿，其重大数学结论仍需外部检验。
 
 今日数字：两万张。这是摩尔线程称已交给同一个客户训练集群的 MTT S5000 图形处理器数量。客户反馈集群已经点亮，实际运行量、利用率和项目收入仍待后续披露。
 
