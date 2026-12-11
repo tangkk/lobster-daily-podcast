@@ -14,7 +14,7 @@
 文字版主页：https://tangkk.github.io/daily_brief/</description>
     <managingEditor>dengjunqi06323011@gmail.com (龙虾日报)</managingEditor>
     <webMaster>dengjunqi06323011@gmail.com (龙虾日报)</webMaster>
-    <lastBuildDate>Thu, 10 Dec 2026 23:11:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:10:00 +0000</lastBuildDate>
     <ttl>60</ttl>
     <itunes:type>episodic</itunes:type>
     <itunes:author>龙虾日报</itunes:author>
@@ -42,7 +42,11 @@
       <itunes:category text="Business News" />
     </itunes:category>
     <itunes:keywords>AI,人工智能,财经,早报,美股,科技新闻,投资,龙虾日报</itunes:keywords>
-    <item><pubDate>Thu, 10 Dec 2026 23:11:26 +0000</pubDate><title>12.11｜美国CPI同比3.7%；标普跌2.9%；Nscale暂缓机房施工｜压力指数 81</title><description>美国十一月消费者价格同比上涨百分之三点七。汽油降价带动总体价格环比微降，食品和住房价格仍在上涨。最新完成的美国股市交易日，标普五百和纳斯达克指数均跌约百分之三。与此同时，人工智能数据中心开发商 Nscale 因项目融资尚未落实，分阶段放缓一处大型机房的施工。台积电公布十一月营收同比增长百分之六十三点五，光网络设备商 Ciena 的季度营收也增长约三成。需求和供给仍有增长，但融资、成本和最终交付正在接受更严格的检验。
+    <item><pubDate>Fri, 11 Dec 2026 23:10:00 +0000</pubDate><title>12.12｜IEA估今年石油需求减少270万桶/日；台韩股市跌逾5%；中国汽车出口破千万｜压力指数 78</title><description>国际能源署的新报告预计，今年全球石油日需求比去年减少二百七十万桶，最新交易日布伦特原油跌约百分之六。前一日美国股市大跌后，台湾和韩国股市各跌逾百分之五，芯片股承压。中国汽车前十一个月出口突破一千万辆。Anthropic 披露其内部模型已经独立完成部分可用于生产的研发改进。Costco 的季度销售仍保持两位数增长，英国十月经济则环比停滞。
+
+今日数字：每日减少二百七十万桶。这是国际能源署对二零二六年全球石油需求同比变化的预测。该机构预计明年日需求回升二百二十万桶，但仍低于二零二五年。这些数字是预测，需要继续用实际消费和库存检验。
+
+文字版：https://tangkk.github.io/daily_brief/2026/12/12/</description><guid isPermaLink="false">ep114-daily-2026-12-12</guid><enclosure url="https://pub-e2d65fa7f70240878f2e556592826485.r2.dev/daily/ep114-daily-2026-12-12.mp3" length="1276940" type="audio/mpeg" /><itunes:duration>00:05:19</itunes:duration><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item><item><pubDate>Thu, 10 Dec 2026 23:11:26 +0000</pubDate><title>12.11｜美国CPI同比3.7%；标普跌2.9%；Nscale暂缓机房施工｜压力指数 81</title><description>美国十一月消费者价格同比上涨百分之三点七。汽油降价带动总体价格环比微降，食品和住房价格仍在上涨。最新完成的美国股市交易日，标普五百和纳斯达克指数均跌约百分之三。与此同时，人工智能数据中心开发商 Nscale 因项目融资尚未落实，分阶段放缓一处大型机房的施工。台积电公布十一月营收同比增长百分之六十三点五，光网络设备商 Ciena 的季度营收也增长约三成。需求和供给仍有增长，但融资、成本和最终交付正在接受更严格的检验。
 
 今日数字：百分之三点七，这是美国十一月消费者价格指数的同比涨幅。剔除食品和能源后，核心价格同比上涨百分之二点九，当月仍上涨百分之零点二。总体价格环比下降百分之零点一，主要受汽油价格大幅下跌推动。
 
