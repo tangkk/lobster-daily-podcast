@@ -14,7 +14,7 @@
 文字版主页：https://tangkk.github.io/daily_brief/</description>
     <managingEditor>dengjunqi06323011@gmail.com (龙虾日报)</managingEditor>
     <webMaster>dengjunqi06323011@gmail.com (龙虾日报)</webMaster>
-    <lastBuildDate>Sat, 12 Dec 2026 23:14:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 23:11:50 +0000</lastBuildDate>
     <ttl>60</ttl>
     <itunes:type>episodic</itunes:type>
     <itunes:author>龙虾日报</itunes:author>
@@ -42,7 +42,11 @@
       <itunes:category text="Business News" />
     </itunes:category>
     <itunes:keywords>AI,人工智能,财经,早报,美股,科技新闻,投资,龙虾日报</itunes:keywords>
-    <item><pubDate>Sat, 12 Dec 2026 23:14:24 +0000</pubDate><title>周回顾 12.13｜美联储加息至4.25%；Nscale机房施工放缓；石油需求预计减少270万桶｜压力指数 78</title><description>美联储把政策利率提高到百分之四至百分之四点二五，美国和亚洲主要股指随后经历明显下跌。人工智能产业链一边出现博通与台积电的强劲销售，一边出现Nscale机房因融资未落实而放缓施工。国际能源署又下调了今年石油需求的判断。下周值得追踪的是融资条件、项目交付、客户付款，以及油价变化能否传递到通胀数据。
+    <item><pubDate>Sun, 13 Dec 2026 23:11:50 +0000</pubDate><title>12.14｜全球服务器季收 2276 亿美元；OpenAI 企业销售低目标 42%｜压力指数 78</title><description>全球服务器市场在第三季度交出创纪录收入，厂商销售额达到两千二百七十六亿美元，出货量和平均售价同时上升。上游硬件交付很强，应用端却有另一组需要留意的数字：《华尔街日报》报道，OpenAI 企业产品十一月销售低于内部目标百分之四十二。华为称昇腾产品年内发货突破百万。今天还关注新模型的音视频能力、美国联邦网络安全行动、卒中治疗试验，以及美国住房成交。
+
+今日数字：两千二百七十六亿美元，这是 IDC 统计的第三季度全球服务器厂商收入，比上年同期增长百分之九十七点三。收入包含卖出更多服务器，也包含每台价格上涨，不能把总额全算成新增算力。
+
+文字版：https://tangkk.github.io/daily_brief/2026/12/14/</description><guid isPermaLink="false">ep116-daily-2026-12-14</guid><enclosure url="https://pub-e2d65fa7f70240878f2e556592826485.r2.dev/daily/ep116-daily-2026-12-14.mp3" length="1471724" type="audio/mpeg" /><itunes:duration>00:06:08</itunes:duration><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item><item><pubDate>Sat, 12 Dec 2026 23:14:24 +0000</pubDate><title>周回顾 12.13｜美联储加息至4.25%；Nscale机房施工放缓；石油需求预计减少270万桶｜压力指数 78</title><description>美联储把政策利率提高到百分之四至百分之四点二五，美国和亚洲主要股指随后经历明显下跌。人工智能产业链一边出现博通与台积电的强劲销售，一边出现Nscale机房因融资未落实而放缓施工。国际能源署又下调了今年石油需求的判断。下周值得追踪的是融资条件、项目交付、客户付款，以及油价变化能否传递到通胀数据。
 
 本周数字：百分之四至百分之四点二五，是美国最新的联邦基金利率目标区间。美联储上调了零点二五个百分点；官员对明年末利率的中位预测，从九月的百分之四点一升到百分之四点六。这是官员各自的预测，之后的决定还要看数据。
 
