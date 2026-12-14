@@ -14,7 +14,7 @@
 文字版主页：https://tangkk.github.io/daily_brief/</description>
     <managingEditor>dengjunqi06323011@gmail.com (龙虾日报)</managingEditor>
     <webMaster>dengjunqi06323011@gmail.com (龙虾日报)</webMaster>
-    <lastBuildDate>Sun, 13 Dec 2026 23:11:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:11:09 +0000</lastBuildDate>
     <ttl>60</ttl>
     <itunes:type>episodic</itunes:type>
     <itunes:author>龙虾日报</itunes:author>
@@ -42,7 +42,11 @@
       <itunes:category text="Business News" />
     </itunes:category>
     <itunes:keywords>AI,人工智能,财经,早报,美股,科技新闻,投资,龙虾日报</itunes:keywords>
-    <item><pubDate>Sun, 13 Dec 2026 23:11:50 +0000</pubDate><title>12.14｜全球服务器季收 2276 亿美元；OpenAI 企业销售低目标 42%｜压力指数 78</title><description>全球服务器市场在第三季度交出创纪录收入，厂商销售额达到两千二百七十六亿美元，出货量和平均售价同时上升。上游硬件交付很强，应用端却有另一组需要留意的数字：《华尔街日报》报道，OpenAI 企业产品十一月销售低于内部目标百分之四十二。华为称昇腾产品年内发货突破百万。今天还关注新模型的音视频能力、美国联邦网络安全行动、卒中治疗试验，以及美国住房成交。
+    <item><pubDate>Mon, 14 Dec 2026 23:11:09 +0000</pubDate><title>12.15｜甲骨文云基础设施收入增 146%；单季自由现金流负 244 亿美元｜压力指数 79</title><description>今天最重要的数字来自甲骨文：云基础设施收入同比增长百分之一百四十六，达到一百亿美元，单季自由现金流却为负二百四十四亿美元。它同时显示算力交付正在变成收入，建设资金仍大量先于回款支出。日本通过食品消费税下调法案，企业短观调查也走强；美国股市三个主要指数周一均跌约百分之一。OpenAI推出能操作电脑的Skydive，中国团队开放了机器人智能体模型。
+
+今日数字：负二百四十四亿美元，是甲骨文截至十一月底财季的自由现金流。同期云基础设施销售达到一百亿美元，建设支出与收入确认发生在不同时间；观察重点是未来客户付款能否覆盖持续投入。
+
+文字版：https://tangkk.github.io/daily_brief/2026/12/15/</description><guid isPermaLink="false">ep117-daily-2026-12-15</guid><enclosure url="https://pub-e2d65fa7f70240878f2e556592826485.r2.dev/daily/ep117-daily-2026-12-15.mp3" length="1525580" type="audio/mpeg" /><itunes:duration>00:06:21</itunes:duration><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item><item><pubDate>Sun, 13 Dec 2026 23:11:50 +0000</pubDate><title>12.14｜全球服务器季收 2276 亿美元；OpenAI 企业销售低目标 42%｜压力指数 78</title><description>全球服务器市场在第三季度交出创纪录收入，厂商销售额达到两千二百七十六亿美元，出货量和平均售价同时上升。上游硬件交付很强，应用端却有另一组需要留意的数字：《华尔街日报》报道，OpenAI 企业产品十一月销售低于内部目标百分之四十二。华为称昇腾产品年内发货突破百万。今天还关注新模型的音视频能力、美国联邦网络安全行动、卒中治疗试验，以及美国住房成交。
 
 今日数字：两千二百七十六亿美元，这是 IDC 统计的第三季度全球服务器厂商收入，比上年同期增长百分之九十七点三。收入包含卖出更多服务器，也包含每台价格上涨，不能把总额全算成新增算力。
 
