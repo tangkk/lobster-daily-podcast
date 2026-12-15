@@ -14,7 +14,7 @@
 文字版主页：https://tangkk.github.io/daily_brief/</description>
     <managingEditor>dengjunqi06323011@gmail.com (龙虾日报)</managingEditor>
     <webMaster>dengjunqi06323011@gmail.com (龙虾日报)</webMaster>
-    <lastBuildDate>Mon, 14 Dec 2026 23:11:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:11:11 +0000</lastBuildDate>
     <ttl>60</ttl>
     <itunes:type>episodic</itunes:type>
     <itunes:author>龙虾日报</itunes:author>
@@ -42,7 +42,11 @@
       <itunes:category text="Business News" />
     </itunes:category>
     <itunes:keywords>AI,人工智能,财经,早报,美股,科技新闻,投资,龙虾日报</itunes:keywords>
-    <item><pubDate>Mon, 14 Dec 2026 23:11:09 +0000</pubDate><title>12.15｜甲骨文云基础设施收入增 146%；单季自由现金流负 244 亿美元｜压力指数 79</title><description>今天最重要的数字来自甲骨文：云基础设施收入同比增长百分之一百四十六，达到一百亿美元，单季自由现金流却为负二百四十四亿美元。它同时显示算力交付正在变成收入，建设资金仍大量先于回款支出。日本通过食品消费税下调法案，企业短观调查也走强；美国股市三个主要指数周一均跌约百分之一。OpenAI推出能操作电脑的Skydive，中国团队开放了机器人智能体模型。
+    <item><pubDate>Tue, 15 Dec 2026 23:11:11 +0000</pubDate><title>12.16｜中国前11月投资降8.9%；Cloudflare签逾86亿美元算力合同｜压力指数 79</title><description>中国最新月度经济数据显示，十一月社会消费品零售额同比仅增长百分之零点五，规模以上工业增加值增长百分之四点六，前十一个月固定资产投资下降百分之八点九。生产中高技术制造仍快，消费和投资却较弱。另一条关键消息是，Cloudflare与一家未具名人工智能公司签下超过八十六亿美元的长期算力服务安排，同时计划先投入约二十三亿美元。美国生产者价格单月小幅回落，股市又跌，纳斯达克指数年内收益转为负数。DeepSeek发布新版开放模型，英国公布新的工资和就业数据。
+
+今日数字：下降百分之八点九，是中国一至十一月固定资产投资的同比变动。十一月单月投资环比又降百分之零点五七，而工业增加值同比仍增百分之四点六。
+
+文字版：https://tangkk.github.io/daily_brief/2026/12/16/</description><guid isPermaLink="false">ep118-daily-2026-12-16</guid><enclosure url="https://pub-e2d65fa7f70240878f2e556592826485.r2.dev/daily/ep118-daily-2026-12-16.mp3" length="1337900" type="audio/mpeg" /><itunes:duration>00:05:34</itunes:duration><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item><item><pubDate>Mon, 14 Dec 2026 23:11:09 +0000</pubDate><title>12.15｜甲骨文云基础设施收入增 146%；单季自由现金流负 244 亿美元｜压力指数 79</title><description>今天最重要的数字来自甲骨文：云基础设施收入同比增长百分之一百四十六，达到一百亿美元，单季自由现金流却为负二百四十四亿美元。它同时显示算力交付正在变成收入，建设资金仍大量先于回款支出。日本通过食品消费税下调法案，企业短观调查也走强；美国股市三个主要指数周一均跌约百分之一。OpenAI推出能操作电脑的Skydive，中国团队开放了机器人智能体模型。
 
 今日数字：负二百四十四亿美元，是甲骨文截至十一月底财季的自由现金流。同期云基础设施销售达到一百亿美元，建设支出与收入确认发生在不同时间；观察重点是未来客户付款能否覆盖持续投入。
 
